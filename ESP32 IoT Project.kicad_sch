@@ -5395,6 +5395,16 @@
 		)
 		(uuid "023796a7-f48d-4876-9d11-b645b82a0a6e")
 	)
+	(label "USB_DP"
+		(at 146.05 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "059101b5-6aac-4eb7-8262-85d8f456f879")
+	)
 	(label "VBUS"
 		(at 78.74 86.36 0)
 		(effects
@@ -5445,6 +5455,16 @@
 			(justify right bottom)
 		)
 		(uuid "3a25fb5e-60f4-4300-8baf-2631aaa01510")
+	)
+	(label "USB_DN"
+		(at 146.05 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "45bf67fe-8552-443f-a994-9305ae82b236")
 	)
 	(label "VBUS"
 		(at 86.36 73.66 0)
@@ -5497,6 +5517,16 @@
 			(justify left bottom)
 		)
 		(uuid "9ae4bce3-c797-4cf9-a1ff-470212249f56")
+	)
+	(label "VBUS"
+		(at 146.05 166.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4442367-c596-4ebf-a834-8b4e72de21c1")
 	)
 	(label "USB_DN"
 		(at 78.74 81.28 0)
@@ -6055,7 +6085,7 @@
 		(dnp no)
 		(uuid "20879c58-b63e-406e-9951-41115dedf096")
 		(property "Reference" "LED2"
-			(at 260.35 101.6 90)
+			(at 266.7 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10486,6 +10516,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "USB_DN" input
+			(at 146.05 158.75 0)
+			(uuid "57aa8924-f479-4854-b44d-b806c950d36a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" input
+			(at 146.05 162.56 0)
+			(uuid "7fa4d1ea-0e83-4d5a-9305-b1b0e7647cc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS" input
+			(at 146.05 166.37 0)
+			(uuid "422e1dfb-92f7-4fb3-95de-43de564e346f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

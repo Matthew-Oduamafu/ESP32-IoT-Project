@@ -416,7 +416,7 @@
         "uuid": "46801ef3-db6f-45ed-aba5-18b4a723517e"
       }
     ],
-    "used_designators": "#FLG1-2,LED1-4,R1-10,VR1,F1,U1,C1-5,#PWR1-20,J1-2",
+    "used_designators": "LED5-6,#PWR21-37,C7-8,C12-14,R11,R13-17,R21,U2-5,J3",
     "variants": []
   },
   "sheets": [
@@ -427,6 +427,14 @@
     [
       "281af2d1-4164-4997-bd90-b39eccc0db24",
       "ESP32-C3-02"
+    ],
+    [
+      "3b67c581-22d0-4084-8d33-c23b04ba2cd1",
+      "Sensors"
+    ],
+    [
+      "2327e97e-da35-4640-9a7e-50121789e1e0",
+      "User interface"
     ]
   ],
   "text_variables": {
@@ -434,6 +442,7 @@
     "desc1": "Description here",
     "name": "Matthew Oduamafu",
     "title1": "ESP32 IoT Project - Root",
+    "title2": "ESP32-C3-02, USB, and flash memory",
     "version": "0.0.1"
   },
   "tuning_profiles": {
