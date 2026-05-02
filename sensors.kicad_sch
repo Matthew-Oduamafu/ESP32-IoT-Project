@@ -3024,7 +3024,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 137.922 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -3105,7 +3105,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 134.62 98.0948 0)
 			(hide yes)
 			(show_name no)
@@ -3263,7 +3263,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 216.8652 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3420,7 +3420,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BME280:PSON65P250X250X100-8N"
+		(property "Footprint" "ESP32 Project Footprints:PSON65P250X250X100-8N"
 			(at 88.9 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3653,7 +3653,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 156.972 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -3734,7 +3734,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 137.922 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -3969,7 +3969,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 59.182 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -4050,7 +4050,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.272 119.38 90)
 			(hide yes)
 			(show_name no)
@@ -4208,7 +4208,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 144.272 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -4366,7 +4366,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 184.15 133.6548 0)
 			(hide yes)
 			(show_name no)
@@ -4447,7 +4447,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 180.34 130.048 90)
 			(hide yes)
 			(show_name no)
@@ -4604,7 +4604,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CMC-5042PF-AC:CUI_CMC-5042PF-AC"
+		(property "Footprint" "ESP32 Project Footprints:CUI_CMC-5042PF-AC"
 			(at 128.27 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4872,7 +4872,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 107.6452 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4951,7 +4951,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TEMT6000X01:TRANS_TEMT6000X01"
+		(property "Footprint" "ESP32 Project Footprints:TRANS_TEMT6000X01"
 			(at 149.86 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5154,7 +5154,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 151.892 119.38 90)
 			(hide yes)
 			(show_name no)
@@ -5234,7 +5234,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MAX4466EXK:SOT65P210X110-5N"
+		(property "Footprint" "ESP32 Project Footprints:SOT65P210X110-5N"
 			(at 180.34 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5487,7 +5487,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 65.532 59.69 90)
 			(hide yes)
 			(show_name no)

@@ -2914,7 +2914,7 @@
 				)
 			)
 		)
-		(property "Footprint" "USLPT2819DT2TR:SW_USLPT2819DT2TR"
+		(property "Footprint" "ESP32 Project Footprints:SW_USLPT2819DT2TR"
 			(at 224.79 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -3121,7 +3121,7 @@
 				)
 			)
 		)
-		(property "Footprint" "USLPT2819DT2TR:SW_USLPT2819DT2TR"
+		(property "Footprint" "ESP32 Project Footprints:SW_USLPT2819DT2TR"
 			(at 189.23 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3328,7 +3328,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 209.042 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -3408,7 +3408,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 			(at 121.92 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3498,7 +3498,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 216.8652 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -3577,7 +3577,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 190.5 114.808 90)
 			(hide yes)
 			(show_name no)
@@ -4000,7 +4000,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 178.7652 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4080,7 +4080,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 125.73 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4473,7 +4473,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 190.5 131.318 90)
 			(hide yes)
 			(show_name no)

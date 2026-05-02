@@ -6003,7 +6003,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 58.42 43.4848 0)
 			(hide yes)
 			(show_name no)
@@ -6085,7 +6085,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 35.2552 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6164,7 +6164,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 149.86 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6242,7 +6242,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ESP32 Project Footprints:T491A"
 			(at 271.4752 53.975 0)
 			(hide yes)
 			(show_name no)
@@ -6321,7 +6321,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 149.86 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -6551,7 +6551,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GSD090012SEU:AMPHENOL_GSD090012SEU"
+		(property "Footprint" "ESP32 Project Footprints:AMPHENOL_GSD090012SEU"
 			(at 213.36 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6806,7 +6806,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 270.8148 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -7042,7 +7042,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 22.352 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -7275,7 +7275,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 241.3 107.442 90)
 			(hide yes)
 			(show_name no)
@@ -7354,7 +7354,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ESP32-C3-WROOM-02-H4:MODULE_ESP32-C3-WROOM-02-H4"
+		(property "Footprint" "ESP32 Project Footprints:MODULE_ESP32-C3-WROOM-02-H4"
 			(at 217.17 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7642,7 +7642,7 @@
 				)
 			)
 		)
-		(property "Footprint" "W25Q32JVSSIQ:SOIC127P790X216-8N"
+		(property "Footprint" "ESP32 Project Footprints:SOIC127P790X216-8N"
 			(at 71.12 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -7852,7 +7852,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 22.352 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -7931,7 +7931,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 149.86 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8007,7 +8007,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 43.18 155.448 90)
 			(hide yes)
 			(show_name no)
@@ -8181,7 +8181,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 246.38 115.062 90)
 			(hide yes)
 			(show_name no)
@@ -8491,7 +8491,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 245.11 49.022 90)
 			(hide yes)
 			(show_name no)
@@ -8648,7 +8648,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 190.5 64.262 90)
 			(hide yes)
 			(show_name no)
@@ -8727,7 +8727,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 58.42 35.8648 0)
 			(hide yes)
 			(show_name no)
@@ -8884,7 +8884,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 96.52 108.458 90)
 			(hide yes)
 			(show_name no)
@@ -9041,7 +9041,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 96.52 95.758 90)
 			(hide yes)
 			(show_name no)
@@ -9123,7 +9123,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:SiliconLabs_QFN-20-1EP_3x3mm_P0.5mm"
+		(property "Footprint" "ESP32 Project Footprints:CP2102NA02GQFN20"
 			(at 100.33 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9259,7 +9259,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 48.26 60.198 90)
 			(hide yes)
 			(show_name no)
@@ -9340,7 +9340,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LEDC2012X120N"
+		(property "Footprint" "ESP32 Project Footprints:LEDC2012X120N"
 			(at 115.57 187.63 0)
 			(hide yes)
 			(show_name no)
@@ -9507,7 +9507,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 262.5852 53.975 0)
 			(hide yes)
 			(show_name no)
@@ -9666,7 +9666,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ESP32 Project Footprints:T491A"
 			(at 261.9248 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -9976,7 +9976,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 149.86 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10054,7 +10054,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 94.9452 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10135,7 +10135,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LEDC2012X120N"
+		(property "Footprint" "ESP32 Project Footprints:LEDC2012X120N"
 			(at 115.57 200.33 0)
 			(hide yes)
 			(show_name no)
@@ -10300,7 +10300,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 149.86 38.1 0)
 			(hide yes)
 			(show_name no)
