@@ -11,6 +11,129 @@
 		(company "${company}")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -3995,6 +4118,18 @@
 		)
 		(uuid "2daebfba-67d1-4931-9578-076c55dbd000")
 	)
+	(rectangle
+		(start 139.7 31.75)
+		(end 158.75 63.5)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3475e078-bcf6-4e05-814e-19686c2dc78a")
+	)
 	(text "USB module"
 		(exclude_from_sim no)
 		(at 30.48 27.94 0)
@@ -4042,6 +4177,18 @@
 			)
 		)
 		(uuid "b7b48569-0ac0-4199-a8db-d2c9202830ea")
+	)
+	(text "Test Points"
+		(exclude_from_sim no)
+		(at 148.59 30.48 0)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+			)
+		)
+		(uuid "dd6ef80c-89fe-49df-a919-f26b0cb7e451")
 	)
 	(junction
 		(at 266.065 45.085)
@@ -4273,7 +4420,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 116.205) (xy 266.7 116.205)
+			(xy 271.78 116.205) (xy 266.7 116.205)
 		)
 		(stroke
 			(width 0)
@@ -4320,6 +4467,16 @@
 			(type default)
 		)
 		(uuid "29a647f5-1a58-4aa0-a425-8b71820420fd")
+	)
+	(wire
+		(pts
+			(xy 154.94 142.24) (xy 152.4 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b4560e1-977f-45e2-ad46-9cd84c4c227b")
 	)
 	(wire
 		(pts
@@ -4373,7 +4530,17 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 105.41) (xy 270.51 105.41)
+			(xy 154.94 181.61) (xy 152.4 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39cd4111-90c5-4d88-9e0a-aaff8034b5d5")
+	)
+	(wire
+		(pts
+			(xy 266.7 105.41) (xy 262.89 105.41)
 		)
 		(stroke
 			(width 0)
@@ -4403,7 +4570,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 114.3) (xy 261.62 116.205)
+			(xy 271.78 114.3) (xy 271.78 116.205)
 		)
 		(stroke
 			(width 0)
@@ -4433,6 +4600,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 167.64) (xy 152.4 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45f884f3-1376-43e8-8dab-bfaba91eb026")
+	)
+	(wire
+		(pts
 			(xy 30.48 156.21) (xy 30.48 148.59)
 		)
 		(stroke
@@ -4450,6 +4627,16 @@
 			(type default)
 		)
 		(uuid "4bf715dc-ed52-4984-8510-325a34700382")
+	)
+	(wire
+		(pts
+			(xy 154.94 132.08) (xy 152.4 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ef9ea37-7f02-427e-b2d5-1392ac1babe9")
 	)
 	(wire
 		(pts
@@ -4503,6 +4690,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 171.45) (xy 133.35 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5891b787-1856-4012-ae11-1f920ee92b8a")
+	)
+	(wire
+		(pts
 			(xy 34.29 71.12) (xy 34.29 72.39)
 		)
 		(stroke
@@ -4543,6 +4740,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 179.07) (xy 133.35 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "661ee48c-29f0-4207-a907-7d70061a30c1")
+	)
+	(wire
+		(pts
 			(xy 34.29 80.01) (xy 34.29 81.28)
 		)
 		(stroke
@@ -4563,7 +4770,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 116.205) (xy 270.51 114.3)
+			(xy 262.89 116.205) (xy 262.89 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4610,6 +4817,26 @@
 			(type default)
 		)
 		(uuid "73dc1ffa-00e1-4379-a0d4-a7f0b5e3858b")
+	)
+	(wire
+		(pts
+			(xy 130.81 181.61) (xy 133.35 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "761156e2-74c1-4d19-9524-ce12e7cdb559")
+	)
+	(wire
+		(pts
+			(xy 154.94 176.53) (xy 152.4 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7658dcb1-a555-45f1-8b4e-d8ed2db4bf28")
 	)
 	(wire
 		(pts
@@ -4713,7 +4940,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 116.205) (xy 270.51 116.205)
+			(xy 266.7 116.205) (xy 262.89 116.205)
 		)
 		(stroke
 			(width 0)
@@ -4753,6 +4980,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 168.91) (xy 133.35 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99a8990f-ec0b-4921-86c8-7f2dbdb0b50c")
+	)
+	(wire
+		(pts
 			(xy 24.13 69.85) (xy 24.13 71.12)
 		)
 		(stroke
@@ -4770,6 +5007,16 @@
 			(type default)
 		)
 		(uuid "9a018831-cd54-4231-9ba0-35366087a365")
+	)
+	(wire
+		(pts
+			(xy 154.94 170.18) (xy 152.4 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b7e6128-c259-435d-8d74-d2527df025f1")
 	)
 	(wire
 		(pts
@@ -4793,7 +5040,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 105.41) (xy 270.51 106.68)
+			(xy 262.89 105.41) (xy 262.89 106.68)
 		)
 		(stroke
 			(width 0)
@@ -4823,7 +5070,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 106.68) (xy 261.62 105.41)
+			(xy 271.78 106.68) (xy 271.78 105.41)
 		)
 		(stroke
 			(width 0)
@@ -4973,6 +5220,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 135.89) (xy 152.4 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2a10414-2090-46a7-b2ce-bb112ef6762b")
+	)
+	(wire
+		(pts
 			(xy 88.265 96.52) (xy 88.265 106.68)
 		)
 		(stroke
@@ -5073,6 +5330,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 146.05) (xy 152.4 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd45fe84-0f52-4559-8860-738434c061a4")
+	)
+	(wire
+		(pts
 			(xy 50.8 44.45) (xy 43.18 44.45)
 		)
 		(stroke
@@ -5143,7 +5410,17 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 105.41) (xy 266.7 105.41)
+			(xy 154.94 179.07) (xy 152.4 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6c8b44f-9f70-4981-b42a-d00ab405eba2")
+	)
+	(wire
+		(pts
+			(xy 271.78 105.41) (xy 266.7 105.41)
 		)
 		(stroke
 			(width 0)
@@ -5191,6 +5468,16 @@
 		)
 		(uuid "0dd22366-76ef-48ed-aad5-c33edcc7b515")
 	)
+	(label "DTR"
+		(at 154.94 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f459e89-7b38-437a-bfa7-2748b09c9106")
+	)
 	(label "CS"
 		(at 53.34 140.97 180)
 		(effects
@@ -5211,7 +5498,17 @@
 		)
 		(uuid "1cdffdb5-dccb-4bc9-849e-f0cb87806bc9")
 	)
-	(label "MOSI_DO"
+	(label "CS"
+		(at 149.86 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2803e2c7-18b6-4d0b-bbbf-a12d10a0223b")
+	)
+	(label "MISO_DO"
 		(at 39.37 153.67 180)
 		(effects
 			(font
@@ -5220,6 +5517,26 @@
 			(justify right bottom)
 		)
 		(uuid "29919dcb-b304-4e52-b268-6d224333a897")
+	)
+	(label "RTS"
+		(at 154.94 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "29b6db73-937c-4ed6-9619-9016e12f2e54")
+	)
+	(label "SCL"
+		(at 154.94 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "34ad1191-6727-4594-8d8e-8ef58145bdb9")
 	)
 	(label "GPIO19"
 		(at 234.95 63.5 0)
@@ -5231,6 +5548,26 @@
 		)
 		(uuid "461eb045-32f9-4054-864d-a74b9ac745ef")
 	)
+	(label "EN"
+		(at 130.81 179.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "49006c61-52ba-481e-8efe-ce8c4a2ca810")
+	)
+	(label "MISO_DO"
+		(at 149.86 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a7f6d66-2614-42f4-a711-ca0d77ba4a3a")
+	)
 	(label "GPIO8"
 		(at 234.95 53.34 0)
 		(effects
@@ -5240,6 +5577,36 @@
 			(justify left bottom)
 		)
 		(uuid "507735b5-c424-4c7e-93f1-915ff24fae41")
+	)
+	(label "PHOTO_C"
+		(at 154.94 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "592b8b33-4dd0-4440-bf64-0bbadc0a80c7")
+	)
+	(label "GPIO8"
+		(at 154.94 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a0752a7-af28-406b-ace2-4cd3ff7320d4")
+	)
+	(label "GPIO19"
+		(at 154.94 181.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5deadebf-bbe6-486a-8244-645d04d1d271")
 	)
 	(label "PHOTO_C"
 		(at 199.39 53.34 180)
@@ -5261,7 +5628,7 @@
 		)
 		(uuid "6359bfd2-4f85-42dc-b97b-b1709e0e5a22")
 	)
-	(label "SCLK"
+	(label "SCL"
 		(at 199.39 58.42 180)
 		(effects
 			(font
@@ -5270,6 +5637,16 @@
 			(justify right bottom)
 		)
 		(uuid "6566b55c-0d75-46c0-992b-7755a020de27")
+	)
+	(label "MOSI_DI"
+		(at 149.86 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6653873b-806b-48dc-8429-c1d6e8d716b9")
 	)
 	(label "SCLK"
 		(at 53.34 143.51 180)
@@ -5291,6 +5668,16 @@
 		)
 		(uuid "8161aa24-60fd-4253-b662-cd0119c52884")
 	)
+	(label "MIC_OUT"
+		(at 154.94 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "82ae0e6d-b087-495f-9200-88dbc3e19eff")
+	)
 	(label "GPIO18"
 		(at 234.95 60.96 0)
 		(effects
@@ -5301,6 +5688,16 @@
 		)
 		(uuid "86ce0f9a-9e01-48c2-9137-45006eeb7c91")
 	)
+	(label "SDA"
+		(at 130.81 168.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8813e85c-1f82-4e2f-b67f-13cc4361ad56")
+	)
 	(label "MOSI_DI"
 		(at 195.58 109.22 180)
 		(effects
@@ -5310,6 +5707,16 @@
 			(justify right bottom)
 		)
 		(uuid "893a29b0-43ab-482e-91e3-61386bde5313")
+	)
+	(label "CS_SD"
+		(at 149.86 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "90cd6433-1b93-4d78-a0b7-c77406ae73c7")
 	)
 	(label "CS"
 		(at 234.95 58.42 0)
@@ -5381,6 +5788,26 @@
 		)
 		(uuid "a358dc6d-8a5d-40ce-a8bf-0578fcbe6b69")
 	)
+	(label "SCL"
+		(at 130.81 171.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "aebf9798-66d3-4243-a9dc-2fdd35d097ae")
+	)
+	(label "BOOT"
+		(at 130.81 181.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "af6c9730-18c9-4f0b-a119-60c8238c05c7")
+	)
 	(label "TX_RX"
 		(at 81.28 58.42 0)
 		(effects
@@ -5411,7 +5838,7 @@
 		)
 		(uuid "be66facc-99f7-45c7-8254-7a28457e4e39")
 	)
-	(label "MOSI_DO"
+	(label "MISO_DO"
 		(at 199.39 55.88 180)
 		(effects
 			(font
@@ -5421,7 +5848,7 @@
 		)
 		(uuid "c30b316a-d6cc-4b76-90d5-43c9e18e4e6e")
 	)
-	(label "MOSI_DO"
+	(label "MISO_DO"
 		(at 245.11 109.22 0)
 		(effects
 			(font
@@ -5431,7 +5858,27 @@
 		)
 		(uuid "c75c97a8-a619-4013-ab8a-3d59954822d4")
 	)
-	(label "DTS"
+	(label "SCLK"
+		(at 149.86 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db1d6c4f-f38a-41ed-bb4f-975f5b49a029")
+	)
+	(label "SDA"
+		(at 154.94 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8d410e7-2e15-4f16-b458-98027ec250b1")
+	)
+	(label "DTR"
 		(at 81.28 66.04 0)
 		(effects
 			(font
@@ -5450,6 +5897,16 @@
 			(justify left bottom)
 		)
 		(uuid "f0fa8f84-67c8-48c3-90f2-0d9cb6bfe2e2")
+	)
+	(label "GPIO18"
+		(at 154.94 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7e9ef4e-a5f9-4b16-a7c1-4fdf6ffdf50d")
 	)
 	(label "RX_TX"
 		(at 199.39 71.12 180)
@@ -5677,6 +6134,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 62.23 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "04c81d06-2439-4554-ba03-0e453c600fca")
+		(property "Reference" "TP5"
+			(at 147.32 58.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Test CS"
+			(at 147.32 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dee7c0b7-859c-4136-b595-19a08f440a92")
+		)
+		(instances
+			(project "ESP32 IoT Project"
+				(path "/46801ef3-db6f-45ed-aba5-18b4a723517e/281af2d1-4164-4997-bd90-b39eccc0db24"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 270.51 50.165 0)
 		(unit 1)
@@ -5752,6 +6285,82 @@
 			(project "ESP32 IoT Project"
 				(path "/46801ef3-db6f-45ed-aba5-18b4a723517e/281af2d1-4164-4997-bd90-b39eccc0db24"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 36.83 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0746c594-594e-437d-9730-a1d1a3cc9e60")
+		(property "Reference" "TP1"
+			(at 147.32 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Test MOSI"
+			(at 147.32 34.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc2dab40-ce0a-44e8-b388-2ecad0b3ce32")
+		)
+		(instances
+			(project "ESP32 IoT Project"
+				(path "/46801ef3-db6f-45ed-aba5-18b4a723517e/281af2d1-4164-4997-bd90-b39eccc0db24"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -6165,7 +6774,8 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 261.62 110.49 0)
+		(at 271.78 110.49 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6175,7 +6785,7 @@
 		(dnp no)
 		(uuid "1c51a4d1-186c-4148-a3f5-5cfbf940b902")
 		(property "Reference" "C13"
-			(at 262.89 107.95 0)
+			(at 270.51 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6186,7 +6796,7 @@
 			)
 		)
 		(property "Value" "0.1u"
-			(at 262.89 113.03 0)
+			(at 270.51 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6197,7 +6807,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 262.5852 114.3 0)
+			(at 270.8148 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6208,7 +6818,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 110.49 0)
+			(at 271.78 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6219,7 +6829,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 261.62 110.49 0)
+			(at 271.78 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7285,6 +7895,82 @@
 			(project "ESP32 IoT Project"
 				(path "/46801ef3-db6f-45ed-aba5-18b4a723517e/281af2d1-4164-4997-bd90-b39eccc0db24"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 55.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "453137f9-8f89-4528-be10-198b29f5bd20")
+		(property "Reference" "TP4"
+			(at 147.32 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Test CS_SD"
+			(at 147.32 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a5642d03-cdbc-429f-a745-2f1300d99798")
+		)
+		(instances
+			(project "ESP32 IoT Project"
+				(path "/46801ef3-db6f-45ed-aba5-18b4a723517e/281af2d1-4164-4997-bd90-b39eccc0db24"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -8948,7 +9634,8 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 270.51 110.49 0)
+		(at 262.89 110.49 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8958,7 +9645,7 @@
 		(dnp no)
 		(uuid "b77f8d8c-748d-4ad0-84f6-f049314bce1a")
 		(property "Reference" "C12"
-			(at 271.78 107.95 0)
+			(at 261.62 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8969,7 +9656,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 270.51 113.03 0)
+			(at 262.89 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8980,7 +9667,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.4752 114.3 0)
+			(at 261.9248 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8991,7 +9678,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 110.49 0)
+			(at 262.89 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9002,7 +9689,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 270.51 110.49 0)
+			(at 262.89 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9259,6 +9946,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5e888cb-a67a-4034-b6d9-ded563292e12")
+		(property "Reference" "TP3"
+			(at 147.32 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Test SCLK"
+			(at 147.32 46.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0735c9e7-44da-4e84-85b2-a827f37b9553")
+		)
+		(instances
+			(project "ESP32 IoT Project"
+				(path "/46801ef3-db6f-45ed-aba5-18b4a723517e/281af2d1-4164-4997-bd90-b39eccc0db24"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 93.98 148.59 0)
 		(unit 1)
@@ -9507,6 +10270,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 43.18 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e852aaf4-3127-403b-a829-3a14b3f5b3b2")
+		(property "Reference" "TP2"
+			(at 147.32 39.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Test MISO"
+			(at 147.32 40.64 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a92830dd-ba3f-4b91-a141-6d9d7a14b5f5")
+		)
+		(instances
+			(project "ESP32 IoT Project"
+				(path "/46801ef3-db6f-45ed-aba5-18b4a723517e/281af2d1-4164-4997-bd90-b39eccc0db24"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 236.22 77.47 0)
 		(unit 1)
@@ -9584,8 +10423,8 @@
 		)
 	)
 	(sheet
-		(at 133.35 158.75)
-		(size 19.05 19.05)
+		(at 133.35 161.925)
+		(size 19.05 26.67)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9600,7 +10439,7 @@
 		)
 		(uuid "2327e97e-da35-4640-9a7e-50121789e1e0")
 		(property "Sheetname" "User interface"
-			(at 133.35 158.0384 0)
+			(at 133.35 161.2134 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9611,7 +10450,7 @@
 			)
 		)
 		(property "Sheetfile" "user_interface.kicad_sch"
-			(at 133.35 178.3846 0)
+			(at 133.35 189.1796 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9619,6 +10458,96 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "BOOT" input
+			(at 133.35 181.61 180)
+			(uuid "ef5d50b7-0472-49e1-955a-81fa9dab9db1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DTR" output
+			(at 152.4 167.64 0)
+			(uuid "731f4de3-f863-48b7-ae1b-c9430404be1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN" input
+			(at 133.35 179.07 180)
+			(uuid "0ccd16cc-2719-40b9-a65d-ff9dc98190b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPIO8" bidirectional
+			(at 152.4 176.53 0)
+			(uuid "a05edb17-eb6d-4ce0-83d7-aa1d2cf6528e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO18" bidirectional
+			(at 152.4 179.07 0)
+			(uuid "4d33dd74-a647-439e-9017-f11affbb73f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO19" bidirectional
+			(at 152.4 181.61 0)
+			(uuid "ff07ea19-ab8c-4feb-a6bc-c4be154322bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RTS" output
+			(at 152.4 170.18 0)
+			(uuid "6685564b-fc49-45c6-8d9d-a16f210da46b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 133.35 171.45 180)
+			(uuid "5349025d-3fda-44ea-9834-db917a2029a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 133.35 168.91 180)
+			(uuid "61271ece-c2bc-475a-a63d-61d37687ef29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -9630,8 +10559,8 @@
 		)
 	)
 	(sheet
-		(at 133.35 133.35)
-		(size 19.05 19.05)
+		(at 133.35 127)
+		(size 19.05 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9646,7 +10575,7 @@
 		)
 		(uuid "3b67c581-22d0-4084-8d33-c23b04ba2cd1")
 		(property "Sheetname" "Sensors"
-			(at 133.35 132.6384 0)
+			(at 133.35 126.2884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9665,6 +10594,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "MIC_OUT" output
+			(at 152.4 132.08 0)
+			(uuid "db561bfe-50da-4da6-9c58-0650080aeec9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHOTO_C" output
+			(at 152.4 135.89 0)
+			(uuid "1d34983b-9ae3-4983-b997-f80f4cfa3d27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL" input
+			(at 152.4 142.24 0)
+			(uuid "68128df4-33ca-47b1-a4fe-90395b27cf80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 152.4 146.05 0)
+			(uuid "c846657f-0c02-431d-91fe-0c6439cdfd02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
