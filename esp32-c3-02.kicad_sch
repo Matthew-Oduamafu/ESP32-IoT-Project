@@ -4191,7 +4191,7 @@
 		(uuid "dd6ef80c-89fe-49df-a919-f26b0cb7e451")
 	)
 	(junction
-		(at 266.065 45.085)
+		(at 266.7 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "07d6d7c2-4b37-4730-8ce9-b2041664a833")
@@ -4227,7 +4227,7 @@
 		(uuid "2a04eecf-d197-41d2-b803-cb3962aa9993")
 	)
 	(junction
-		(at 233.045 111.76)
+		(at 233.68 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b2c93b0-07a7-4f6e-9d1f-bacfeeb02fc9")
@@ -4251,7 +4251,7 @@
 		(uuid "75ea9aa9-61db-4a69-893b-70d03015d2d8")
 	)
 	(junction
-		(at 266.7 116.205)
+		(at 266.7 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "836622c6-acde-4286-adf2-b2ed581016b4")
@@ -4350,7 +4350,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.045 114.3) (xy 233.045 111.76)
+			(xy 233.68 114.3) (xy 233.68 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4420,7 +4420,7 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 116.205) (xy 266.7 116.205)
+			(xy 271.78 116.84) (xy 266.7 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4430,7 +4430,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 45.085) (xy 270.51 46.355)
+			(xy 270.51 45.72) (xy 270.51 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4450,7 +4450,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.065 43.18) (xy 266.065 45.085)
+			(xy 266.7 43.18) (xy 266.7 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4510,7 +4510,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 46.355) (xy 261.62 45.085)
+			(xy 261.62 46.99) (xy 261.62 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4570,7 +4570,7 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 114.3) (xy 271.78 116.205)
+			(xy 271.78 114.3) (xy 271.78 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4650,7 +4650,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 96.52) (xy 88.265 96.52)
+			(xy 81.28 96.52) (xy 88.9 96.52)
 		)
 		(stroke
 			(width 0)
@@ -4770,7 +4770,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 116.205) (xy 262.89 114.3)
+			(xy 262.89 116.84) (xy 262.89 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4860,7 +4860,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.045 111.76) (xy 257.81 111.76)
+			(xy 233.68 111.76) (xy 257.81 111.76)
 		)
 		(stroke
 			(width 0)
@@ -4890,7 +4890,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 55.88) (xy 270.51 53.975)
+			(xy 270.51 55.88) (xy 270.51 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4900,7 +4900,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.065 45.085) (xy 270.51 45.085)
+			(xy 266.7 45.72) (xy 270.51 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4940,7 +4940,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 116.205) (xy 262.89 116.205)
+			(xy 266.7 116.84) (xy 262.89 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4960,7 +4960,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 116.205) (xy 266.7 123.19)
+			(xy 266.7 116.84) (xy 266.7 123.19)
 		)
 		(stroke
 			(width 0)
@@ -5030,7 +5030,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 43.18) (xy 266.065 43.18)
+			(xy 238.76 43.18) (xy 266.7 43.18)
 		)
 		(stroke
 			(width 0)
@@ -5160,7 +5160,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.265 106.68) (xy 92.71 106.68)
+			(xy 88.9 106.68) (xy 92.71 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5170,7 +5170,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 111.76) (xy 233.045 111.76)
+			(xy 231.14 111.76) (xy 233.68 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5230,7 +5230,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.265 96.52) (xy 88.265 106.68)
+			(xy 88.9 96.52) (xy 88.9 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5270,7 +5270,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 45.085) (xy 266.065 45.085)
+			(xy 261.62 45.72) (xy 266.7 45.72)
 		)
 		(stroke
 			(width 0)
@@ -5280,7 +5280,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 114.3) (xy 233.045 114.3)
+			(xy 231.14 114.3) (xy 233.68 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5380,7 +5380,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 53.975) (xy 261.62 55.88)
+			(xy 261.62 54.61) (xy 261.62 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6211,7 +6211,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 270.51 50.165 0)
+		(at 270.51 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6221,7 +6221,7 @@
 		(dnp no)
 		(uuid "0652ecc6-cce8-4c1c-ba45-93d17406c353")
 		(property "Reference" "C7"
-			(at 271.78 47.625 0)
+			(at 271.78 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6232,7 +6232,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 270.51 52.705 0)
+			(at 270.51 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6243,7 +6243,7 @@
 			)
 		)
 		(property "Footprint" "ESP32 Project Footprints:T491A"
-			(at 271.4752 53.975 0)
+			(at 271.4752 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6254,7 +6254,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 50.165 0)
+			(at 270.51 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6265,7 +6265,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 270.51 50.165 0)
+			(at 270.51 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9476,7 +9476,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 261.62 50.165 0)
+		(at 261.62 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9486,7 +9486,7 @@
 		(dnp no)
 		(uuid "b08873af-111e-4de0-88e4-a63cb6b8241d")
 		(property "Reference" "C8"
-			(at 262.89 47.625 0)
+			(at 262.89 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9497,7 +9497,7 @@
 			)
 		)
 		(property "Value" "0.1u"
-			(at 262.89 52.705 0)
+			(at 262.89 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9508,7 +9508,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 262.5852 53.975 0)
+			(at 262.5852 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9519,7 +9519,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 50.165 0)
+			(at 261.62 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9530,7 +9530,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 261.62 50.165 0)
+			(at 261.62 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10423,7 +10423,7 @@
 		)
 	)
 	(sheet
-		(at 133.35 161.925)
+		(at 133.35 162.56)
 		(size 19.05 26.67)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10439,7 +10439,7 @@
 		)
 		(uuid "2327e97e-da35-4640-9a7e-50121789e1e0")
 		(property "Sheetname" "User interface"
-			(at 133.35 161.2134 0)
+			(at 133.35 161.8484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10450,7 +10450,7 @@
 			)
 		)
 		(property "Sheetfile" "user_interface.kicad_sch"
-			(at 133.35 189.1796 0)
+			(at 133.35 189.8146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
