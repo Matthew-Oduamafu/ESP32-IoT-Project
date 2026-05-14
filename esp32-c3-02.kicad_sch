@@ -8727,7 +8727,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "ESP32 Project Footprints:T491A"
 			(at 58.42 35.8648 0)
 			(hide yes)
 			(show_name no)
