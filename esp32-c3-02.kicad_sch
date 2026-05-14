@@ -7987,7 +7987,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52cacf31-5979-4a81-9ab4-c75e562755fc")
-		(property "Reference" "R17"
+		(property "Reference" "R22"
 			(at 43.18 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8049,7 +8049,7 @@
 		(instances
 			(project "ESP32 IoT Project"
 				(path "/46801ef3-db6f-45ed-aba5-18b4a723517e/281af2d1-4164-4997-bd90-b39eccc0db24"
-					(reference "R17")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -8462,7 +8462,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 245.11 50.8 270)
+		(at 245.11 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8472,16 +8472,6 @@
 		(dnp no)
 		(uuid "6f6baa38-93c5-46a0-9c13-4a35af5d9efd")
 		(property "Reference" "R15"
-			(at 245.11 53.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "50"
 			(at 245.11 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8491,8 +8481,18 @@
 				)
 			)
 		)
+		(property "Value" "50"
+			(at 245.11 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 245.11 49.022 90)
+			(at 245.11 52.578 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8619,7 +8619,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 190.5 66.04 270)
+		(at 190.5 66.04 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8629,16 +8629,6 @@
 		(dnp no)
 		(uuid "7de38095-9eb1-4f04-94ec-bd411352b39d")
 		(property "Reference" "R20"
-			(at 190.5 68.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "50"
 			(at 190.5 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8648,8 +8638,18 @@
 				)
 			)
 		)
+		(property "Value" "50"
+			(at 190.5 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 190.5 64.262 90)
+			(at 190.5 67.818 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
