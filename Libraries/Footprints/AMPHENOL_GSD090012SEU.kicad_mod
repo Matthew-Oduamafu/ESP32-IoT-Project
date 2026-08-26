@@ -67,7 +67,6 @@
   (fp_line (start -14.65 12.75) (end 14.65 12.75) (layer F.CrtYd) (width 0.05))
   (fp_line (start 14.65 12.75) (end 14.65 -14.3) (layer F.CrtYd) (width 0.05))
   (fp_line (start 14.65 -14.3) (end -14.65 -14.3) (layer F.CrtYd) (width 0.05))
-  (fp_circle (center 6.875 -14.75) (end 6.975 -14.75) (layer F.SilkS) (width 0.2))
   (fp_circle (center 6.875 -14.75) (end 6.975 -14.75) (layer F.Fab) (width 0.2))
   (fp_line (start 7.695 -12.5) (end 8.555 -12.5) (layer F.SilkS) (width 0.127))
   (fp_line (start 5.195 -12.5) (end 6.055 -12.5) (layer F.SilkS) (width 0.127))

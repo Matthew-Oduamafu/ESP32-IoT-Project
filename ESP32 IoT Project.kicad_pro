@@ -823,7 +823,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../../../../Desktop/ESP32_Gerber",
       "specctra_dsn": "",
       "vrml": ""
     },
