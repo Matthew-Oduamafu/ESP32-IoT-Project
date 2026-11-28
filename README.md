@@ -9,11 +9,8 @@ The board is an ESP32 IoT board that includes a microphone, BME280 sensor, batte
 
 ## Preview Images
 
-### 3D View (Front)
-![3D Front](ESP32%20IoT%20Project_3D_Front.png)
-
-### 3D View (Back)
-![3D Back](ESP32%20IoT%20Project_3D_Back.png)
+### 3D View (Front & Back)
+![3D Front and Back](Premium%20front%20and%20reverse%20PCB%20comparison.png)
 
 ### Schematic
 ![Schematic](ESP32%20IoT%20Project_Schematic.png)
